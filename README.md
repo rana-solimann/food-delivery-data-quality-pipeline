@@ -128,7 +128,7 @@ The sample data contains one delivered order, with two units of fried chicken re
 ![Pipeline Freshness](screenshots/pipeline_freshness.png)
 
 ### Revenue by Month
-![Revenue by Month](screenshots/revenue%20by%20month.png)
+![Revenue by Month](screenshots/revenue_by_month.png)
 
 ### Top-Selling Item by Revenue
 ![Top-Selling Item by Revenue](screenshots/top-selling_item_by_revenue.png)
