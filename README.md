@@ -121,8 +121,17 @@ The sample data contains one delivered order, with two units of fried chicken re
 
 ## Screenshots
 
-Screenshots of selected SQL execution results are included with the project to demonstrate the queries and their outputs.
+### Data Cleaning
+![Cleaned Data](screenshots/cleaned_data.png)
 
+### Pipeline Freshness
+![Pipeline Freshness](screenshots/pipeline_freshness.png)
+
+### Revenue by Month
+![Revenue by Month](screenshots/revenue%20by%20month.png)
+
+### Top-Selling Item by Revenue
+![Top-Selling Item by Revenue](screenshots/top-selling_item_by_revenue.png)
 ## How to Run
 
 1. Open Oracle SQL Developer and connect to an Oracle database.
